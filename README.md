@@ -1,112 +1,137 @@
-# 👋 Hello, I'm Bessem Mahjoub
+<p align="center">
+  <img src="assets/banner.png" alt="Bessem Mahjoub, Data & AI Engineer" width="100%">
+</p>
 
-🎯 **Junior Data Engineer** — spécialisé Azure · Databricks · Cloud, avec un profil hybride **Data Engineering + DevOps**.  
-📍 Paris, France | 🎓 Master Data Engineering & Cloud Computing — AIVANCITY  
-🔍 Disponible en CDI à partir de novembre 2026
+<p align="center">
+  <a href="https://github.com/bessem-mahjoub">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=2800&pause=900&color=7C6FF7&center=true&vCenter=true&width=720&lines=Data+%26+AI+Engineer;Microsoft+Fabric+%C2%B7+Databricks+%C2%B7+Snowflake+%C2%B7+dbt;LLM+%C2%B7+RAG+%C2%B7+Agents+IA+%C2%B7+n8n;Data+%2B+Cloud+%2B+DevOps+%E2%80%94+de+l'ingestion+%C3%A0+la+prod" alt="Data & AI Engineer">
+  </a>
+</p>
 
----
-
-## 💡 À propos de moi
-
-- 🏭 Expérience concrète en alternance chez **Saint-Gobain (Placoplatre)** sur des pipelines de données industrielles end-to-end
-- ⚙️ Maîtrise complète du cycle data : **ETL/ELT · dbt · Medallion · Snowflake · Microsoft Fabric · Azure Databricks**
-- ☁️ Profil hybride **Data + Cloud + DevOps** : à l'aise de l'ingestion des données jusqu'au déploiement CI/CD en production
-- 🤖 Expérience sur des sujets **IA/LLM** : chatbot RAG (GraphRAG + LangChain + Neo4j) déployé sur Azure
-- 🛠️ Solide background **DevOps** : Docker, Kubernetes, Terraform, CI/CD GitLab/GitHub Actions/Jenkins
-
----
-
-## 🔭 Je travaille actuellement sur
-
-Une **plateforme de données industrielle temps réel** chez Saint-Gobain :
-- Pipelines ETL/ELT sur **Azure Databricks** et **Microsoft Fabric**
-- Architecture **Medallion** avec **dbt** et alimentation **Snowflake**
-- Orchestration **Airflow** et **Azure Data Factory**
-- Applications **PowerApps** et automatisation **Power Automate**
-- Chatbot **RAG** (GraphRAG + LangChain) pour les techniciens de maintenance
+<p align="center">
+  <a href="https://www.linkedin.com/in/bessem-mahjoub"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://bessem-mahjoub.github.io"><img src="https://img.shields.io/badge/Portfolio-7C6FF7?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio"></a>
+  <a href="mailto:bassem.mahjoub13@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <img src="https://img.shields.io/badge/CDI-Disponible%20imm%C3%A9diatement-22C55E?style=for-the-badge" alt="Disponible immédiatement">
+</p>
 
 ---
 
-## 🌱 J'apprends actuellement
+## 👋 À propos de moi
 
-- **Streaming temps réel** : Apache Flink, Kafka Streams
-- **MLOps avancé** : Kubeflow, MLflow en production
-- **Feature Store** et architectures **Data Mesh**
-- **AWS Bedrock** et LLMs appliqués à la data
+Ingénieur en informatique spécialisé en **Data Engineering**, avec de fortes compétences en **IA générative** et un profil hybride **Data + Cloud + DevOps**.
+
+- 🏭 **Un an d'alternance chez Saint-Gobain (Placoplatre)** sur des pipelines de données industrielles end-to-end
+- ⚙️ Cycle data complet : **ETL/ELT · dbt · Medallion · Snowflake · Microsoft Fabric · Azure Databricks**
+- 📊 Nombreux rapports **Power BI** (modélisation, DAX, KPI) construits avec les équipes métier
+- 🤖 **IA / LLM** : chatbot GraphRAG (LangChain + Neo4j) en production, agents IA avec **n8n**
+- 🛠️ **DevOps** : Docker, Kubernetes, Terraform, CI/CD GitLab, GitHub Actions et Jenkins
+- 🎓 Diplôme d'Ingénieur en Informatique (ESPRIT) · Master 2 Data Engineering & Cloud Computing (AIVANCITY)
+- 📍 Paris · mobilité partout en France · **disponible immédiatement en CDI**
+
+
+---
+
+## 🏭 Ce que j'ai construit chez Saint-Gobain
+
+Une **plateforme de données industrielle temps réel** :
+
+| Domaine | Réalisation |
+|---|---|
+| ⚡ **Pipelines** | ETL/ELT sur **Azure Databricks** et **Microsoft Fabric** |
+| 🥇 **Modélisation** | Architecture **Medallion** avec **dbt** et alimentation **Snowflake** |
+| 🔁 **Orchestration** | **Airflow** et **Azure Data Factory** |
+| 📊 **BI** | Rapports **Power BI** (DAX, KPI) pour les équipes métier |
+| 📱 **Automatisation** | Applications **PowerApps** et flux **Power Automate** |
+| 🤖 **IA** | Chatbot **RAG** (GraphRAG + LangChain) pour les techniciens de maintenance |
+
+---
+
+## 🚀 Projets
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="assets/graphrag.png" alt="Assistant IA de maintenance">
+      <h3>🏭 Assistant IA de maintenance</h3>
+      <sub>Projet de fin d'études · Saint-Gobain</sub>
+      <p>Pipeline temps réel <b>Kafka → Spark → Delta Lake</b> (Medallion) sur Fabric, chatbot <b>GraphRAG + LangChain + Neo4j</b> exposé via FastAPI. Qualité : Data Contracts, DuckDB, OpenTelemetry. Déployé sur <b>Azure</b> via Docker Compose.</p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="assets/job-agent.png" alt="Agent IA de suivi de candidatures">
+      <h3>🤖 Agent IA de suivi de candidatures</h3>
+      <sub>Projet personnel · n8n · LLM</sub>
+      <p>Lit chaque matin mes mails de recrutement, les classe avec un <b>LLM</b> (réception, entretien, test, refus, offre) et met à jour mon tableau de suivi <b>sans doublon</b>, avec un récapitulatif quotidien.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="assets/zyma3d.png" alt="ZYMA3D">
+      <h3>🌐 ZYMA3D</h3>
+      <sub>Projet personnel · React · n8n</sub>
+      <p>Création du site web en <b>React</b> et de workflows <b>n8n</b> connectant des applications via API REST et webhooks, avec un <b>agent IA</b>.</p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="assets/aws.png" alt="Modern Data Platform AWS">
+      <h3>☁️ Modern Data Platform serverless</h3>
+      <sub>AWS · Medallion · Terraform</sub>
+      <p>Data Lake <b>S3</b> en Medallion, orchestration <b>Lambda + Step Functions</b>, transformation <b>Glue (PySpark) + Databricks</b>, exposition <b>Athena + Redshift</b>, gouvernance IAM + CloudWatch.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="assets/gcp.png" alt="Streaming Data Platform GCP">
+      <h3>🔵 Streaming Data Platform</h3>
+      <sub>GCP · Apache Beam · BigQuery</sub>
+      <p>Pipeline temps réel <b>Pub/Sub → Beam / Dataflow → BigQuery</b>, orchestration Cloud Composer et visualisation <b>Looker Studio</b>.</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🌱 J'apprends actuellement</h3>
+      <ul>
+        <li><b>Streaming temps réel</b> : Apache Flink, Kafka Streams</li>
+        <li><b>MLOps avancé</b> : Kubeflow, MLflow en production</li>
+        <li><b>Feature Store</b> et architectures <b>Data Mesh</b></li>
+        <li><b>AWS Bedrock</b> et LLMs appliqués à la data</li>
+      </ul>
+    </td>
+  </tr>
+</table>
 
 ---
 
 ## 🧰 Tech Stack
 
-### 📊 Data Engineering
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python)
-![PySpark](https://img.shields.io/badge/PySpark-E25A1C?style=for-the-badge&logo=apachespark)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql)
-![dbt](https://img.shields.io/badge/dbt-FF694B?style=for-the-badge&logo=dbt)
-![Snowflake](https://img.shields.io/badge/Snowflake-29B5E8?style=for-the-badge&logo=snowflake)
-![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks)
-![Apache Airflow](https://img.shields.io/badge/Airflow-017CEE?style=for-the-badge&logo=apache-airflow)
-![Kafka](https://img.shields.io/badge/Kafka-231F20?style=for-the-badge&logo=apachekafka)
-![Delta Lake](https://img.shields.io/badge/Delta%20Lake-003366?style=for-the-badge)
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb)
-![BigQuery](https://img.shields.io/badge/BigQuery-4285F4?style=for-the-badge&logo=googlebigquery)
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,postgres,mongodb,kafka,azure,aws,gcp,docker,kubernetes,terraform,ansible,gitlab,githubactions,jenkins,prometheus,grafana,react,fastapi,linux,git&perline=10" alt="Tech stack">
+</p>
 
----
-
-### ☁️ Cloud
-![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure)
-![Microsoft Fabric](https://img.shields.io/badge/Microsoft%20Fabric-0078D4?style=for-the-badge&logo=microsoft)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws)
-![GCP](https://img.shields.io/badge/GCP-4285F4?style=for-the-badge&logo=googlecloud)
-
----
-
-### 🔧 DevOps & CI/CD
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes)
-![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform)
-![GitLab CI](https://img.shields.io/badge/GitLab%20CI-FC6D26?style=for-the-badge&logo=gitlab)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions)
-![Azure DevOps](https://img.shields.io/badge/Azure%20DevOps-0078D4?style=for-the-badge&logo=azuredevops)
-![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins)
-![Ansible](https://img.shields.io/badge/Ansible-000000?style=for-the-badge&logo=ansible)
-![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus)
-![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana)
-
----
-
-### 🤖 IA & LLM
-![LangChain](https://img.shields.io/badge/LangChain-000000?style=for-the-badge)
-![GraphRAG](https://img.shields.io/badge/GraphRAG-FF6B6B?style=for-the-badge)
-![Neo4j](https://img.shields.io/badge/Neo4j-008CC1?style=for-the-badge&logo=neo4j)
-![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge&logo=mlflow)
-![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi)
-![PowerApps](https://img.shields.io/badge/PowerApps-742774?style=for-the-badge&logo=powerapps)
-
----
-
-## 🚀 Projets notables
-
-### 🏭 RAG Platform industrielle — Saint-Gobain
-> Pipeline temps réel **Kafka → Spark → Delta Lake** (Medallion) · Chatbot **GraphRAG + LangChain + Neo4j** · Déployé sur **Azure** via Docker Compose · Data Contracts + DuckDB + OpenTelemetry
-
-### ☁️ Modern Data Platform serverless — AWS
-> Data Lake **S3** en architecture Medallion · Orchestration **AWS Lambda + Step Functions** · Transformation **AWS Glue (PySpark) + Databricks** · Exposition **Athena + Redshift** · Gouvernance **IAM + CloudWatch**
-
-### 🖥️ Application web RH — Harington
-> Architecture **microservices** Spring Boot · Front-end **Angular** · **MongoDB** · CI/CD **Jenkins** · **Docker/Kubernetes**
-
----
-
-## 📊 GitHub Stats
-
-![Bessem's GitHub stats](https://github-readme-stats.vercel.app/api?username=bessem-mahjoub&show_icons=true&theme=radical)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=bessem-mahjoub&layout=compact&theme=radical)
+<p align="center">
+  <img src="https://img.shields.io/badge/Microsoft%20Fabric-0078D4?style=flat-square&logo=microsoft&logoColor=white" alt="Microsoft Fabric">
+  <img src="https://img.shields.io/badge/Databricks-FF3621?style=flat-square&logo=databricks&logoColor=white" alt="Databricks">
+  <img src="https://img.shields.io/badge/Snowflake-29B5E8?style=flat-square&logo=snowflake&logoColor=white" alt="Snowflake">
+  <img src="https://img.shields.io/badge/dbt-FF694B?style=flat-square&logo=dbt&logoColor=white" alt="dbt">
+  <img src="https://img.shields.io/badge/Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white" alt="Airflow">
+  <img src="https://img.shields.io/badge/PySpark-E25A1C?style=flat-square&logo=apachespark&logoColor=white" alt="PySpark">
+  <img src="https://img.shields.io/badge/Delta%20Lake-003366?style=flat-square" alt="Delta Lake">
+  <img src="https://img.shields.io/badge/BigQuery-4285F4?style=flat-square&logo=googlebigquery&logoColor=white" alt="BigQuery">
+  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" alt="Power BI">
+  <img src="https://img.shields.io/badge/PowerApps-742774?style=flat-square&logo=powerapps&logoColor=white" alt="PowerApps">
+  <img src="https://img.shields.io/badge/Azure%20DevOps-0078D4?style=flat-square&logo=azuredevops&logoColor=white" alt="Azure DevOps">
+  <br>
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangChain">
+  <img src="https://img.shields.io/badge/GraphRAG-FF6B6B?style=flat-square" alt="GraphRAG">
+  <img src="https://img.shields.io/badge/Neo4j-008CC1?style=flat-square&logo=neo4j&logoColor=white" alt="Neo4j">
+  <img src="https://img.shields.io/badge/MLflow-0194E2?style=flat-square&logo=mlflow&logoColor=white" alt="MLflow">
+  <img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="n8n">
+</p>
 
 ---
 
 ## 📫 Contact
 
-📧 bassem.mahjoub13@gmail.com
-🌍 [LinkedIn](https://www.linkedin.com/in/bessem-mahjoub)
-📍 Paris, France
+<p align="center">
+  📧 <a href="mailto:bassem.mahjoub13@gmail.com">bassem.mahjoub13@gmail.com</a> &nbsp;·&nbsp;
+  💼 <a href="https://www.linkedin.com/in/bessem-mahjoub">LinkedIn</a> &nbsp;·&nbsp;
+  🌍 <a href="https://bessem-mahjoub.github.io">Portfolio</a> &nbsp;·&nbsp;
+  📍 Paris, France
+</p>
